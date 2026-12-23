@@ -18,19 +18,21 @@
     <meta property="og:image:alt" content="Una rocola encendida junto a un letrero de neón que dice RA Games" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="./assets/index-DwXGcN7C.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-v-736AKd.css">
+    <script type="module" crossorigin src="./assets/index-9nxz8wHm.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-uj9gq4pi.css">
   </head>
   <body data-vista="inicio">
     <canvas id="estrellas" aria-hidden="true"></canvas>
     <div id="cielo">
       <section class="mundo" id="mundo-juegos"><div class="plano">
         <video muted playsinline preload="auto" poster="./escenas/juegos-inicio.webp" src="./escenas/juegos.mp4" aria-hidden="true" tabindex="-1"></video>
+        <div class="galaxia"><i></i></div>
         <img class="final" alt="" data-src="./escenas/juegos.webp" />
         <div class="vivo" id="rocola"></div>
       </div></section>
       <section class="mundo" id="mundo-serio"><div class="fondo"></div><div class="plano">
         <video muted playsinline preload="auto" poster="./escenas/serio-inicio.webp" src="./escenas/serio.mp4" aria-hidden="true" tabindex="-1"></video>
+        <div class="galaxia"><i></i></div>
         <img class="final" alt="" data-src="./escenas/serio.webp" />
         <div class="vivo" id="tablero"></div>
       </div></section>
@@ -41,6 +43,7 @@
         <a class="cambio" href="#juegos" data-mundo="juegos">Juegos</a>
         <a class="cambio" href="#serio" data-mundo="serio">Aprender y organizar</a>
         <button type="button" id="abrir-indice" data-t="indice">Proyectos</button>
+        <button type="button" id="sonido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500l4.500 4v-13l-4.500 4z" /><path class="onda" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11" /><path class="tacha" d="M16 9.500l5 5M21 9.500l-5 5" /></svg></button>
         <button type="button" id="idioma" lang="en" aria-label="Switch to English">EN</button>
       </nav>
     </header>
