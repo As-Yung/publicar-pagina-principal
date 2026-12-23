@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39;; connect-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>RA Games Studio</title>
+    <meta name="description" content="Los proyectos de RA Games Studio en un reloj de sol gigante: mueve el sol y la sombra te lleva a cada uno." />
+    <meta name="theme-color" content="#12304a" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://main.ragamesstudio.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://main.ragamesstudio.com/" />
+    <meta property="og:title" content="RA Games Studio" />
+    <meta property="og:description" content="Mueve el sol y la sombra te lleva a cada proyecto." />
+    <meta property="og:image" content="https://main.ragamesstudio.com/portada.jpg" />
+    <meta property="og:image:alt" content="Un anillo de bronce enorme en el desierto, con el sol adentro" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="./assets/index-a3q4wy2u.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-zlopWX-G.css">
+  </head>
+  <body class="cargando">
+    <canvas id="mundo" aria-hidden="true"></canvas>
+    <header>
+      <a class="marca" href="#" id="inicio">RA Games Studio</a>
+      <nav>
+        <button type="button" id="abrir-indice" data-t="indice">Proyectos</button>
+        <button type="button" id="idioma" lang="en" aria-label="Switch to English">EN</button>
+      </nav>
+    </header>
+    <main>
+      <section id="ficha" aria-live="polite">
+        <h1 id="titulo">RA Games Studio</h1>
+        <p id="frase">Mueve el sol. La sombra te lleva a cada proyecto.</p>
+        <p class="acciones"><a id="entrar" class="boton" href="#lista">Ver los proyectos</a> <span id="nota"></span></p>
+      </section>
+    </main>
+    <footer id="reloj">
+      <button type="button" id="antes" class="flecha" aria-label="Proyecto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+      <output id="hora">05:00</output>
+      <div class="via">
+        <div id="marcas" aria-hidden="true"></div>
+        <i id="astro" aria-hidden="true"></i>
+        <input id="sol" type="range" min="0" max="24" step="0.05" value="5" aria-label="Hora del sol" />
+      </div>
+      <button type="button" id="despues" class="flecha" aria-label="Proyecto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+    </footer>
+    <dialog id="indice" aria-labelledby="titulo-indice">
+      <div class="cabeza">
+        <h2 id="titulo-indice" data-t="indice">Proyectos</h2>
+        <button type="button" id="cerrar-indice" data-t="cerrar">Cerrar</button>
+      </div>
+      <ol id="lista"><li><a href="https://english.ragamesstudio.com/"><time>07:00</time><span><strong>Aprender inglés</strong><small>Del A1 al C2 con tarjetas, conversación, lectura, dictado y canciones. Pensado para hablar con soltura, también de tecnología.</small></span><em>english.ragamesstudio.com</em></a></li><li><a href="https://finance.ragamesstudio.com/"><time>12:00</time><span><strong>Control financiero</strong><small>Ingresos, gastos, ahorro, acciones, deudas e impuestos, mes a mes y en un solo lugar.</small></span><em>finance.ragamesstudio.com</em></a></li><li><a href="https://relics.thetimeswar.com/"><time>18:00</time><span><strong>La guerra de los tiempos: Reliquias del alma</strong><small>Un RPG de formaciones con almas que despiertan a los nueve años, Soñadores que crean dimensiones y 20 reliquias que transforman a quien las lleva.</small></span><em>relics.thetimeswar.com</em></a></li><li><a href="https://www.youtube.com/@ra-games-studio"><time>22:00</time><span><strong>El canal de RA Games</strong><small>Función de noche en el autocine del estudio: los videos de RA Games Studio en YouTube.</small></span><em>youtube.com</em></a></li></ol>
+    </dialog>
+    <div id="destello" aria-hidden="true"></div>
+  </body>
+</html>
