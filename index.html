@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; media-src &#39;self&#39; blob:; font-src &#39;self&#39;; connect-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>RA Games Studio</title>
+    <meta name="description" content="Todos los proyectos de RA Games Studio en dos galaxias: los juegos viven en una rocola y los de aprender y organizar en un rompecabezas." />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://main.ragamesstudio.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://main.ragamesstudio.com/" />
+    <meta property="og:title" content="RA Games Studio" />
+    <meta property="og:description" content="Dos galaxias: una se vuelve rocola y la otra, rompecabezas. Elige un disco o una ficha." />
+    <meta property="og:image" content="https://main.ragamesstudio.com/portada.jpg" />
+    <meta property="og:image:alt" content="Una rocola encendida junto a un letrero de neón que dice RA Games" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="./assets/index-DYADM3FX.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BfimRUaq.css">
+  </head>
+  <body data-vista="inicio" class="cargando">
+    <canvas id="estrellas" aria-hidden="true"></canvas>
+    <div id="cielo">
+      <section class="mundo" id="mundo-juegos"><div class="plano">
+        <video muted playsinline poster="./escenas/juegos-inicio.webp" aria-hidden="true" tabindex="-1"></video>
+        <div class="galaxia"><i></i></div>
+        <img class="final" alt="" data-src="./escenas/juegos.webp" />
+        <div class="vivo" id="rocola"></div>
+      </div></section>
+      <section class="mundo" id="mundo-serio"><div class="fondo"></div><div class="plano">
+        <video muted playsinline poster="./escenas/serio-inicio.webp" aria-hidden="true" tabindex="-1"></video>
+        <div class="galaxia"><i></i></div>
+        <img class="final" alt="" data-src="./escenas/serio.webp" />
+        <div class="vivo" id="tablero"></div>
+      </div></section>
+    </div>
+    <div id="carga" role="progressbar" aria-label="Cargando" aria-valuemin="0" aria-valuemax="100"></div>
+    <header>
+      <h1><a href="#">RA Games Studio</a></h1>
+      <nav>
+        <a class="cambio" href="#juegos" data-mundo="juegos">Juegos</a>
+        <a class="cambio" href="#serio" data-mundo="serio">Aprender y organizar</a>
+        <button type="button" id="abrir-indice" data-t="indice">Proyectos</button>
+        <button type="button" id="sonido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500l4.500 4v-13l-4.500 4z" /><path class="onda" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11" /><path class="tacha" d="M16 9.500l5 5M21 9.500l-5 5" /></svg></button>
+        <button type="button" id="idioma" lang="en" aria-label="Switch to English">EN</button>
+      </nav>
+    </header>
+    <main>
+      <a class="puerta" href="#juegos" data-mundo="juegos"><strong>Juegos</strong><span></span></a>
+      <a class="puerta" href="#serio" data-mundo="serio"><strong>Aprender y organizar</strong><span></span></a>
+      <div id="estante" role="group"></div>
+      <section id="ficha">
+        <div id="texto" aria-live="polite"><h2 id="titulo"></h2><p id="frase"></p></div>
+        <p class="acciones"><a id="entrar" class="boton" href="#"></a><span id="nota"></span></p>
+        <p class="paso"><button type="button" id="antes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><span id="cuenta"></span><button type="button" id="despues"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></p>
+      </section>
+      <p id="aviso" data-t="aviso">Toca en cualquier parte para oír la música</p>
+      <button type="button" id="saltar" data-t="saltar">Saltar</button>
+    </main>
+    <dialog id="indice" aria-labelledby="titulo-indice">
+      <div class="cabeza"><h2 id="titulo-indice" data-t="indice">Proyectos</h2><button type="button" id="cerrar-indice" data-t="cerrar">Cerrar</button></div>
+      <div id="lista"><h3>Juegos</h3><ul><li><a href="https://relics.thetimeswar.com/"><strong>La guerra de los tiempos: Reliquias del alma</strong><em>relics.thetimeswar.com</em><small>Un RPG de formaciones con almas que despiertan a los nueve años, Soñadores que crean dimensiones y 20 reliquias que transforman a quien las lleva.</small></a></li><li><a href="https://www.youtube.com/@ra-games-studio"><strong>RA Games en YouTube</strong><em>youtube.com</em><small>El canal del estudio, con los videos de RA Games Studio.</small></a></li></ul><h3>Aprender y organizar</h3><ul><li><a href="https://english.ragamesstudio.com/"><strong>Aprender inglés</strong><em>english.ragamesstudio.com</em><small>Del A1 al C2 con tarjetas, conversación, lectura, dictado y canciones. Pensado para hablar con soltura, también de tecnología.</small></a></li><li><a href="https://finance.ragamesstudio.com/"><strong>Control financiero</strong><em>finance.ragamesstudio.com</em><small>Ingresos, gastos, ahorro, acciones, deudas e impuestos, mes a mes y en un solo lugar.</small></a></li></ul></div>
+    </dialog>
+    <noscript><div class="sin-js"><h3>Juegos</h3><ul><li><a href="https://relics.thetimeswar.com/"><strong>La guerra de los tiempos: Reliquias del alma</strong><em>relics.thetimeswar.com</em><small>Un RPG de formaciones con almas que despiertan a los nueve años, Soñadores que crean dimensiones y 20 reliquias que transforman a quien las lleva.</small></a></li><li><a href="https://www.youtube.com/@ra-games-studio"><strong>RA Games en YouTube</strong><em>youtube.com</em><small>El canal del estudio, con los videos de RA Games Studio.</small></a></li></ul><h3>Aprender y organizar</h3><ul><li><a href="https://english.ragamesstudio.com/"><strong>Aprender inglés</strong><em>english.ragamesstudio.com</em><small>Del A1 al C2 con tarjetas, conversación, lectura, dictado y canciones. Pensado para hablar con soltura, también de tecnología.</small></a></li><li><a href="https://finance.ragamesstudio.com/"><strong>Control financiero</strong><em>finance.ragamesstudio.com</em><small>Ingresos, gastos, ahorro, acciones, deudas e impuestos, mes a mes y en un solo lugar.</small></a></li></ul></div></noscript>
+  </body>
+</html>
